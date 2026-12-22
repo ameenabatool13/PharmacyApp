@@ -4,6 +4,7 @@ A desktop Database Management System built with **C# Windows Forms (.NET 10)** a
 
 ## Project Structure
 
+```text
 PharmacyApp/
 ├── main1.sql                # Database schema (5 tables, constraints) & sample data
 ├── main2.sql                # Reporting & verification SQL queries
@@ -21,7 +22,7 @@ PharmacyApp/
     ├── SalesForm.resx       # Sales form resources
     ├── ReportsForm.cs       # Reports & summaries view
     └── ContactForm.cs       # Contacts / supplier & customer management
-
+```
 ## Database Overview (`PharmacyDB`)
 
 Defined in `main1.sql`:
